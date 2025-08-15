@@ -1,0 +1,984 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+    overflow-x: hidden;
+}
+
+header{
+    /* position: fixed; */
+    position: sticky;
+    top: 0;
+    background-color: #020101CF;
+    width: 100vw;
+    height: 110px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    top: 0;
+    z-index: 9999;
+    
+} 
+@keyframes load{
+    from{
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes underline-in{
+    from{
+        transform: scaleX(0);
+        transform-origin: left;
+    }
+    to{
+        transform: scaleX(1);
+        transform-origin: left;
+    }
+}
+@keyframes underline-out{
+    from{
+        transform: scaleX(1);
+        transform-origin: left;
+    }
+    to{
+        transform: scaleX(0);
+        transform-origin: left;
+    }
+}
+.logo{
+    width: 13%;
+    height: 70%;
+    background-image: url(Images-UOL/image-103.webp);
+    background-size: cover;
+}
+.nav-links{
+    display: flex;
+    margin: 0px;
+   padding: 0px;
+}
+.nav-links a{
+    position: relative;
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    margin: 0 15px;
+    padding-bottom: 4px;
+    transition: color 1s;
+}
+.nav-links a::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #FF620B;
+    bottom: 0;
+    left: 0;
+    transform: scaleX(0);
+    transition: transform 0.3s ease-in-out;
+}
+.nav-links a:hover::after,
+.nav-links a:focus::after{
+animation: underline-in 0.5s cubic-bezier(0.4,0,0.2,1) forwards;
+}
+.nav-links a:not(:hover):not(:focus)::after {
+    animation: underline-out 0.5s cubic-bezier(0.4,0,0.2,1) forwards;
+}
+.nav-links li {
+    list-style: none;
+      
+}
+.apply {
+    background-color: #FF620B;
+    padding: 12px 24px;
+    font-size: 1.2rem;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 1s ease, border 0.3s ease;
+}
+.apply a{
+    text-decoration: none;
+    color: #FFFFFF;
+    transition: color 0.3s ease;
+}
+
+
+.apply:hover {
+    background-color: transparent;
+    border: 2px solid #FF620B;
+    box-shadow: 0 0 10px rgba(255, 98, 11, 0.5);
+    
+}
+.apply:hover a {
+    color: #FF620B;
+}
+.hero{
+    position: fixed;
+    
+    width: 100vw;
+    height: 90vh;
+    background-image: url(Images-UOL/Campus-photo1.jpg);
+    background-size: cover;
+    z-index: -1;
+   
+}
+
+.hero-content{
+    position: relative;
+   height: 90vh;
+   display: flex;
+   flex-direction: column;
+    justify-content: center;
+    width: 100vw;
+    z-index: 1;
+}
+
+
+.hero-content h2 {
+    font-size: 4rem;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+    margin-bottom: 0px;
+    margin-left: 18%;
+    animation: load 1s cubic-bezier(0.4,0,0.2,1) 0.1s both;
+    font-family: "EB Garamond", serif;
+}
+.hero-content h1 {
+    font-size: 6rem;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 0px 0px;
+    margin-left: 18%;
+    animation: load 1.2s cubic-bezier(0.4,0,0.2,1) 0.1s both;
+    font-family: "EB Garamond" !important;
+}
+.hero-content p {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-top: 0px;
+    font-weight: bold;
+    margin-left: 30%;
+    width: 50%;
+    animation: load 1.5s cubic-bezier(0.4,0,0.2,1) 0.2s both;
+}
+.hero-content a {
+    background-color: #FF620B;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    font-size: 1.2rem;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 30%;
+    width: 4%;
+    text-align: center;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    animation: load 1.8s cubic-bezier(0.4,0,0.2,1) 0.3s both;
+}
+.hero-content a:hover {
+    background-color: white;
+    box-shadow: 0 0 10px rgba(255, 98, 11, 0.5);
+    color: #FF620B;
+}
+ .search {
+    top: 20px;
+    right: 20px;
+    background-color: #F6F6F6;
+    height: 30vh;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+font-size: 1.3rem;
+    display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;     /* Vertical center */
+    padding: 20px;
+    color: #323232;
+    z-index: 1;
+}
+.search h3 {
+    font-family: "EB Garamond" !important;
+    font-size: 2.5rem;
+    font-weight: 500;
+    
+}
+.search-content {
+    width: 70vw;
+}
+
+
+.checkbox {
+    display: flex;
+    gap: 70px;        
+    
+}
+
+input[type="text"] {
+    height: 25px;
+    width: 100%;
+    max-width: 90%;        
+    padding: 10px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}
+#search-button {
+    background-color: transparent;
+    color: #323232;;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 1px solid #323232;
+    cursor: pointer;
+    font-size: 1.2rem;
+    margin-top: 10px;
+    transition: color 0.3s ease, background-color 0.3s ease, border 0.3s ease, box-shadow 0.3s ease;
+    font-weight: bold;
+}
+#search-button:hover {
+    background-color: #FF620B;
+    color: #FFFFFF;
+    border: 1px solid #FF620B;
+    box-shadow: 0 0 10px rgba(255, 98, 11, 0.5);
+}
+.research{
+    position: relative;
+    background-color: #FFFFFF;
+    display: flex;
+    height: 90vh;
+    align-items: center;
+    overflow: hidden;
+    justify-content: space-evenly;
+    z-index: 1;
+}
+.research-left{
+    display: flex;
+    flex-direction: column;
+    width: 17%;
+    height: 100%;
+    margin-top: 180px;
+    z-index: 0;
+    
+}
+.research-heading h2{
+    font-size: 4.5rem;
+    font-weight: 400;
+    color: #323232;
+    font-family: "EB Garamond", serif;
+    margin-bottom: 0px;
+    margin-top: 0;
+}
+.underline {
+    width: 140px;
+    height: 7px;
+    background-color: #C0BBB8;
+    margin-bottom: 20px;
+    border-radius: 25px;
+    animation: underline-in 0.5s cubic-bezier(0.4,0,0.2,1) forwards;
+}
+.research-left p {
+    font-size: 1.2rem;
+    color: #323232;
+    padding: 0;
+    margin-top: 20px;
+    line-height: 1.6;
+    animation: load 1.5s cubic-bezier(0.4,0,0.2,1) 0.2s both;
+}
+#para-span{
+    background-color: #C0BBB8;
+    color: #ffffff;
+}
+#icon{
+    font-size: 1.5rem;
+    color: #FF620B;
+    margin-left: 10px;
+}
+.research-left a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.discover{
+    animation: load 1.8s cubic-bezier(0.4,0,0.2,1) 0.3s both;
+}
+.research-left a:hover{
+    color: #FF620B;
+    font-size: 1.5rem;
+    transition: color 0.3s ease, font-size 0.3s ease , text-shadow 0.3s ease;
+    
+}
+.research-right{
+    
+    width: 40%;
+    height: 90%;
+    background-image: url(Images-UOL/Research1.jpg);
+    padding: 0px 0px 0px 0px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+}
+.research-pic{
+    width: 100%;
+    height: 50%;
+    background-color: #00000080;
+
+}
+.research-pic-content{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    
+  font-family: "EB Garamond", serif;
+     font-weight: 500;
+    font-size: 1.2rem;
+     margin-left: 20px;
+     line-height: 1.3;
+    color: #FFFFFF;
+   
+}
+.research-pic-content-txt{
+   margin: 40px 50px 0 0px; 
+}
+.research-pic-content h3{
+    font-size: 2.5rem;
+    margin: 0px;
+    padding: 0px;
+}
+.research-pic-content a{
+    text-decoration: none;
+    color: #FF620B;
+    font-weight: 500;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+.research-pic-content a:hover{
+    color: #fffb00;
+    font-size: 1.5rem;
+    transition: color 0.3s ease, font-size 0.3s ease , text-shadow 0.3s ease;
+}
+
+/* News */
+.news{
+    background-color: #F6F6F6;
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    overflow: hidden; 
+    z-index: 1;
+}
+.news h2{
+    font-size: 4.5rem;
+    font-weight: 400;
+    color: #323232;
+    font-family: "EB Garamond", serif;
+    margin: 59px 0px 0px 14.4%;
+}
+.underline-news {
+    width: 140px;
+    height: 7px;
+    background-color: #C0BBB8;
+    margin-bottom: 20px;
+    border-radius: 25px;
+    animation: underline-in 0.5s cubic-bezier(0.4,0,0.2,1) forwards;
+    margin-left: 14.4%;
+}
+
+.n-box{
+    display: flex;
+    align-items: center;
+    width: 70vw;
+    height: 100%;
+    margin: auto;
+    padding: 20px 0px 50px 0px;
+    gap: 20px;
+}
+.n-box-left{
+    background-image: url(Images-UOL/Campus-photo.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 60%;
+    
+}
+.n-box-left-minibox{
+    background-color: #00000080;
+    width: 100%;
+    height: 25%;
+    margin-top: 68%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.n-box-left-minibox a{
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: Helvetica,Arial,  sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+.n-box-left-minibox-content{
+    margin-left: 10px;
+}
+.n-box-left-minibox :first-child{
+    margin-top: 40px;
+}
+.n-box-left-minibox a:hover{
+    color: #FF620B;
+    transition: color 0.3s ease, font-size 0.3s ease , text-shadow 0.3s ease;
+}
+.n-box-left-minibox>p a{
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin: 0px;
+    padding: 0px;
+}
+.n-date a{
+    color:#8B8B8B;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 0px;
+    padding: 0px;
+}
+.n-box-right{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.n-box-right-top{
+    background-image: url(Images-UOL/news-right1.jpg);
+    background-size: cover;
+    height: 49%;
+    width: 100%;
+}
+.n-box-righttop-minibox{
+    background-color: #00000080;
+    width: 100%;
+    height: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin-top: 26.5%;
+} 
+.n-box-righttop-minibox a{
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: Helvetica,Arial,  sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+.n-box-righttop-minibox :first-child{
+    margin-top: 20px;
+   
+
+}
+.n-box-righttop-minibox a:hover{
+    color: #FF620B;
+    transition: color 0.3s ease, font-size 0.3s ease , text-shadow 0.3s ease;
+}
+.n-box-righttop-minibox p{
+    margin: 2px 0px 0px 0px;
+
+}
+.n-box-righttop-minibox>p a{
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin: 0px;
+    padding: 0px;
+}
+.n-date a{
+    color:#8B8B8B;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 0px;
+    padding: 0px;
+}
+/* ----------------------------------------------------------------------------- */
+.n-box-right-bottom{
+    background-image: url(Images-UOL/news-right2.jpeg);
+    background-size: cover;
+    height: 49%;
+    width: 100%;
+}
+.n-box-rightbottom-minibox{
+    background-color: #00000080;
+    width: 100%;
+    height: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin-top: 26.5%;
+}
+.n-box-rightbottom-minibox a{
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: Helvetica,Arial,  sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+.n-box-rightbottom-minibox :first-child{
+    margin-top: 20px;
+}
+.n-box-rightbottom-minibox a:hover{
+    color: #FF620B;
+    transition: color 0.3s ease, font-size 0.3s ease , text-shadow 0.3s ease;
+}
+.n-box-rightbottom-minibox p{
+    margin: 2px 0px 0px 0px;
+
+}
+.n-box-rightbottom-minibox>p a{
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin: 0px;
+    padding: 0px;
+}
+.n-date a{
+    color:#8B8B8B;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 0px;
+    padding: 0px;
+}
+.academics{
+    background-color: #FFFFFF;
+    height: 120vh;
+    overflow: hidden; 
+    z-index: 1;
+}
+.academics-content{
+    display: flex;
+    flex-direction: column;
+    margin: 0% 14.4%;
+    height: 100%;
+    padding: 3% 0%;
+}
+.academics h2{
+    font-size: 5rem;
+    font-weight: 400;
+    color: #000406;
+    font-family: "EB Garamond", serif;
+    margin: 0;
+}
+.underline {
+    width: 140px;
+    height: 7px;
+    background-color: #C0BBB8;
+    margin-bottom: 10px;
+    border-radius: 25px;
+    animation: underline-in 0.5s cubic-bezier(0.4,0,0.2,1) forwards;
+}
+.academics p {
+    font-size: 1.1rem;
+    color: #323232;   
+    padding: 15px 0px;
+    margin: 0;
+    font-family:  Helvetica, Arial,sans-serif;
+}
+
+
+.academics-boxrow{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+    height: 31%;
+
+}
+/* 1 */
+.academics-box1{
+    width: 32%;
+    height: 100%;
+    margin: 0px;
+    transition: transform 0.3s ease;
+    background-image: url(Images-Mgc/academics1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* 2 */
+.academics-box2{
+    width: 32%;
+    height: 100%;
+    margin: 0px;
+    transition: transform 0.3s ease;
+    background-image: url(Images-UOL/academics2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* 3 */
+.academics-box3{
+    width: 32%;
+    height: 100%;
+    margin: 0px;
+    transition: transform 0.3s ease;
+    background-image: url(Images-UOL/academics3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* 4 */
+.academics-box4{
+    width: 32%;
+    height: 100%;
+    margin: 0px;
+    transition: transform 0.3s ease;
+    background-image: url(Images-UOL/academics4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* 5 */
+.academics-box5{
+    width: 32%;
+    height: 100%;
+    margin: 0px;
+    transition: transform 0.3s ease;
+    background-image: url(Images-UOL/academics5.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* 6 */
+.academics-box6{
+    width: 32%;
+    height: 100%;
+    margin: 0px;
+    transition: transform 0.3s ease;
+    background-image: url(Images-UOL/academics6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.academics-box-mini{
+    background-color: #00000080;
+    width: 100%;
+    height: 35%;
+    margin-top: 53%;
+}
+.academics-box-mini-content{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 20px;
+
+    
+}
+.academics-box-mini a{
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: Helvetica,Arial,  sans-serif;
+    font-weight: bold;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+    border-radius: 25px;
+    padding: 15px 30px;
+    
+}
+.academics-box-mini-content a:hover{
+    color: #fffb00;
+    font-size:1.6rem ;
+}
+.featured{
+    text-align: center;
+    font-family: "EB Garamond", serif;
+}
+.featured h4{
+    font-family: "EB Garamond", serif;
+    font-weight: lighter;
+    margin: 10px 0px;
+    font-size: 2.5rem;
+}
+.events{
+    background-color: #333232;
+    color: rgb(255, 255, 255);
+    height: 75vh;
+    overflow: hidden;
+    z-index: 1;
+}
+.events-content{
+    display: flex;
+    flex-direction: column;
+    margin: 0% 14.4%;
+    height: 100%;
+    padding: 3% 0%;
+}
+.events-content h2{
+    font-size: 5rem;
+    font-family: "EB Garamond", serif;
+    margin: 0;
+    color: #FFFFFF;
+    font-weight: lighter;
+}
+.events-boxrow{
+    display: flex;
+    color: #000000;
+    margin-top: 20px;
+    height: 65%;
+    gap: 20px;
+}
+.events-box{
+    background-color: #F6F6F6;
+    width: 35%;
+    
+}
+.events-box-content{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    height: 91%;
+}
+.events-box-content a{
+    color: #353434;
+    padding: 13px 26px;
+    border: #FF620B 3px solid;
+    text-decoration: none;
+    width: 22%;
+    border-radius: 8px;
+    font-family: "EB Garamond", serif;
+    font-weight: bold;
+    transition: all 0.3s ease, border 0.3s ease;
+}
+.events-box-content a:hover{
+    background-color: #FF620B;
+    color: white;
+}
+.events-box-content h3{
+    font-size: 1.2rem;
+    margin: 0;
+    padding-top: 20px;
+    color: #000000;
+    font-family:Helvetica, Arial,  sans-serif;
+    padding-bottom: 16px;
+}
+.events-bar{
+    height: 1px;
+    background-color: #000000;
+}
+.events-box-content p{
+    font-family: "EB Garamond", serif;
+    padding-bottom: 5px;
+    margin: 8px;
+    color: #5A5A5A;
+}
+.school{
+    margin-top: 16px;
+    color: #5A5A5A;
+    font-size: 1.2rem;
+}
+.details p{
+    margin: 0;
+    padding-top: 50px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+.location{
+    width: 50%;
+}
+.location p{
+    margin: 0;
+    font-size: 1.15rem;
+    font-family:  Helvetica, Arial,sans-serif;
+}
+.events-date-time{
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 0,9rem;
+    font-family:  Helvetica, Arial,sans-serif;
+}
+.pics{
+    height: 141vh;
+    width: 100vw;
+    background-color: #F6F6F6;
+    padding: 10px 0px;
+}
+.pics-row1{
+    display: flex;
+    justify-content: space-between;
+    height: 50vh;
+}
+.pic1{
+    background-image: url(Images-UOL/pic1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 20%;
+}
+.pic3{
+    background-image: url(Images-UOL/pic3.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 20%;
+}
+.pic2{
+    background-image: url(Images-UOL/pic2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 58.8%;
+}
+.pics-row2{
+    display: flex;
+    justify-content: space-between;
+    height: 90vh;
+    padding-top: 10px;
+}
+.pic4{
+    width: 35%;
+    height: 100%;
+    background-image: url(Images-UOL/pic4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.pic6{
+    width: 23%;
+    height: 100%;
+    background-image: url(Images-UOL/pic6.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.pic5{
+    height: 100%;
+    width: 41%;
+}
+.pic5-1{
+     width: 100%;
+    height: 49%;
+    background-image: url(Images-UOL/pic5-1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.pic5-2{
+    display: flex;
+    width: 100%;
+    height: 50%;
+    padding-top: 10px;
+}
+.pic5-2-1{
+      width: 49%;
+    height: 100%;
+    background-image: url(Images-UOL/pic5-2-1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.pic5-2-2{
+      width: 49%;
+    height: 100%;
+    background-image: url(Images-UOL/pic5-2-2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.footer{
+    background-color: #333232;
+    height: 80vh;
+    overflow: hidden;
+}
+.social-media{
+    display: flex;
+ width: 100vw;
+    height: 110px;
+    padding-top: 50px;
+}
+.foot-logo{
+    background-image: url(Images-UOL/image-103.webp);
+    width: 15%;
+    height: 100%;
+    background-repeat: no-repeat;
+    margin-left: 14.4%;
+}
+.social{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-left: 40%;
+    
+}
+.social img{
+    width: 30px;
+   transition: all ease-in 0.1s;
+}
+.social img:hover{
+    width: 50px;
+   box-shadow: 0px 5px 5px rgba(34, 30, 30, 0.5);
+}
+.section2{
+    padding: 5% 14.4% 1%;
+    display: flex;
+    justify-content: space-between;
+}
+.section2 h2{
+    font-size: 1.2rem;
+    color: #FFFFFF;
+    margin: 0;
+}
+.section2 a{
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+    line-height: normal;
+    transition: all ease-in 0.1s;
+}
+.section2 a:hover{
+    color: #FF620B;
+}
+.section3{
+    border-top:1px solid #ccc;
+    display: flex;
+    padding: 2% 14.4%;
+    color: #FFFFFF;
+    justify-content: space-between;
+    font-weight: 100;
+}
+.privacy{
+    text-decoration: underline;
+}
+.comparison{
+    width: 100vw;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    background-color: #f6f6f6;
+    align-items: center;
+}
+
+.orignalbox2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 80px;
+    width: 70%;
+    height: 80%;
+    box-shadow: 5px 10px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    background-color: #dadada;
+}
+.orignalbox2 video{
+    width: 800px;
+    height: 90%;
+    box-shadow: 5px 10px 10px rgba(216, 83, 6, 0.1);
+    background-color: #F6F6F6;
+}
+.orignalbox2 h2{
+   font-family: "EB Garamond", serif;
+   font-weight: lighter;
+   font-size: 3rem;
+   text-align: center;
+   color: #5A5A5A;
+}
