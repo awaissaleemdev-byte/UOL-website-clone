@@ -12,7 +12,7 @@ The project was created as part of my learning journey to strengthen my skills i
 
 ## 🖥️ Live Demo
 [Click here to view the project](#)  
-*(Add your GitHub Pages or Netlify/Vercel link here after deployment)*
+https://github.com/awaissaleemdev-byte/uol-website-clone.git
 
 ## 📷 Screenshots
 | Original Website | Clone Version |
