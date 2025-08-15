@@ -7,20 +7,10 @@ The project was created as part of my learning journey to strengthen my skills i
 - HTML5 semantic structure
 - CSS3 styling and layout
 - Pixel-perfect design replication
-- Side-by-side comparison with the original website
 - Organized folder structure for easy code navigation
 
-## 🖥️ Live Demo
-[Click here to view the project](#)  
-https://github.com/awaissaleemdev-byte/uol-website-clone.git
-
-## 📷 Screenshots
-| Original Website | Clone Version |
-|------------------|--------------|
-| *(Add screenshot)* | *(Add screenshot)* |
 
 ## 🛠️ Technologies Used
 - HTML
 - CSS
 
-## 📂 Project Structure
